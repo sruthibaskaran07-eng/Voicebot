@@ -1,0 +1,48 @@
+A simple Python project that uses Voice Recognition + Selenium Automation to perform hands-free Google search.
+
+This project allows the user to perform a Google search using voice commands instead of typing.
+The system captures the user’s voice using a microphone, converts it into text using the SpeechRecognition library, and automatically performs a Google search using Selenium WebDriver.
+
+It is helpful for:
+✔ Hands-free searching
+✔ Users who have difficulty typing
+✔ Fast automation tasks
+✔ Simple voice-controlled applications
+
+Libraries Used
+Library	Purpose
+selenium	Browser automation
+webdriver_manager	Automatically installs correct ChromeDriver
+speech_recognition	Converts voice input to text
+pyaudio	Helps record audio from microphone
+time (sleep)	Adds delay for browser loading
+
+Installation
+
+Before running the project, install the required libraries:
+
+pip install selenium
+pip install webdriver-manager
+pip install SpeechRecognition
+pip install pyaudio
+
+How to Run
+
+Make sure your microphone is working
+
+Run the Python file:
+
+python voicesearch.py
+
+
+When the message appears:
+
+Speak something...
+
+
+→ Say your search word or sentence clearly.
+
+Chrome will automatically open and search your spoken query.
+
+Browser stays open until you press ENTER.
+
